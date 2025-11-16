@@ -1,0 +1,58 @@
+*{
+
+    margin: 0;
+    padding:0;
+}
+body{
+
+    text-align: center;
+    background-color: #66666e;
+}
+main{
+
+display :flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+}
+.container{
+
+
+display :flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+
+
+}
+.button{
+    height:170px;
+    width:170px;
+    border:10px solid black;
+    border-radius: 20%;
+margin:2.5rem;
+}
+.red{
+
+    background-color: #e76f51;
+}
+.green{
+
+    background-color:#2a9d8f;
+}
+.yellow{
+
+    background-color: #e9c46a;
+}
+.purple{
+
+    background-color:#cdb4db;
+}
+.actionC{
+
+    background-color: green;
+}
+.randomC{
+
+    background-color: white;
+}
